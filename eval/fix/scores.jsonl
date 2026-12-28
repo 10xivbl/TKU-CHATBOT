@@ -1,0 +1,5 @@
+{"id": 7, "context_precision": 0.9999999999, "faithfulness_rag": 0.625, "faithfulness_rag_gold": 0.0, "faithfulness_base_gold": 0.0}
+{"id": 19, "context_precision": 0.49999999995, "faithfulness_rag": 0.9285714285714286, "faithfulness_rag_gold": 0.9285714285714286, "faithfulness_base_gold": 0.2857142857142857}
+{"id": 37, "context_precision": 0.49999999995, "faithfulness_rag": 0.875, "faithfulness_rag_gold": 0.75, "faithfulness_base_gold": 0.07692307692307693}
+{"id": 42, "context_precision": 0.249999999975, "faithfulness_rag": 1.0, "faithfulness_rag_gold": 0.25, "faithfulness_base_gold": 0.18181818181818182}
+{"id": 47, "context_precision": 0.5833333333041666, "faithfulness_rag": 1.0, "faithfulness_rag_gold": 0.6666666666666666, "faithfulness_base_gold": 0.6}

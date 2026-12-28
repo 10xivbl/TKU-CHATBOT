@@ -1,0 +1,8 @@
+# Separate venv for scoring (score.py, accuracy.py, merge_final.py, make_doc.py, make_table.py).
+# Versions used for the reported results (21-22 December 2026). ragas is not a bot dependency.
+ragas==0.4.4
+google-genai==3.12.0
+python-dotenv==1.2.4
+diskcache==5.6.4
+jsonref==1.1.0
+python-docx==1.2.0

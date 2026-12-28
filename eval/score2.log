@@ -1,0 +1,107 @@
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+id=1 context_precision=0.83 faithfulness_rag=0.67 faithfulness_rag_gold=1.00 faithfulness_base_gold=0.50
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+id=2 context_precision=0.67 faithfulness_rag=0.80 faithfulness_rag_gold=0.60 faithfulness_base_gold=0.00
+id=3 context_precision=1.00 faithfulness_rag=0.75 faithfulness_rag_gold=0.25 faithfulness_base_gold=0.20
+id=4 context_precision=1.00 faithfulness_rag=1.00 faithfulness_rag_gold=0.33 faithfulness_base_gold=0.75
+id=5 context_precision=0.50 faithfulness_rag=0.67 faithfulness_rag_gold=0.67 faithfulness_base_gold=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=6 context_precision=1.00 faithfulness_rag=0.50 faithfulness_rag_gold=0.50 faithfulness_base_gold=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=7 context_precision=0.00 faithfulness_rag=0.00 faithfulness_rag_gold=0.00 faithfulness_base_gold=0.00
+  metric failed: IncompleteOutputException('The output is incomplete due to a max_tokens length limit.')
+  metric failed: IncompleteOutputException('The output is incomplete due to a max_tokens length limit.')
+id=8 context_precision=1.00 faithfulness_rag=nan faithfulness_rag_gold=nan faithfulness_base_gold=0.25
+id=9 context_precision=0.25 faithfulness_rag=0.00 faithfulness_rag_gold=0.25 faithfulness_base_gold=0.00
+id=10 context_precision=0.33 faithfulness_rag=0.33 faithfulness_rag_gold=0.33 faithfulness_base_gold=0.25
+id=11 context_precision=0.50 faithfulness_rag=0.89 faithfulness_rag_gold=0.89 faithfulness_base_gold=0.12
+id=12 context_precision=1.00 faithfulness_rag=0.80 faithfulness_rag_gold=0.80 faithfulness_base_gold=0.60
+id=13 context_precision=0.50 faithfulness_rag=1.00 faithfulness_rag_gold=0.75 faithfulness_base_gold=0.75
+id=14 context_precision=1.00 faithfulness_rag=1.00 faithfulness_rag_gold=0.00 faithfulness_base_gold=0.00
+id=15 context_precision=1.00 faithfulness_rag=1.00 faithfulness_rag_gold=0.70 faithfulness_base_gold=0.00
+id=16 context_precision=1.00 faithfulness_rag=0.80 faithfulness_rag_gold=0.80 faithfulness_base_gold=0.00
+  metric failed: IncompleteOutputException('The output is incomplete due to a max_tokens length limit.')
+  metric failed: IncompleteOutputException('The output is incomplete due to a max_tokens length limit.')
+id=17 context_precision=1.00 faithfulness_rag=nan faithfulness_rag_gold=nan faithfulness_base_gold=0.20
+id=18 context_precision=1.00 faithfulness_rag=0.90 faithfulness_rag_gold=0.90 faithfulness_base_gold=0.50
+id=19 context_precision=1.00 faithfulness_rag=0.85 faithfulness_rag_gold=0.92 faithfulness_base_gold=0.29
+id=20 context_precision=1.00 faithfulness_rag=0.80 faithfulness_rag_gold=1.00 faithfulness_base_gold=0.33
+id=21 context_precision=0.00 faithfulness_rag=1.00 faithfulness_rag_gold=0.33 faithfulness_base_gold=0.80
+id=22 context_precision=1.00 faithfulness_rag=0.33 faithfulness_rag_gold=0.33 faithfulness_base_gold=1.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=23 context_precision=0.14 faithfulness_rag=1.00 faithfulness_rag_gold=0.33 faithfulness_base_gold=0.29
+id=24 context_precision=0.68 faithfulness_rag=0.75 faithfulness_rag_gold=0.25 faithfulness_base_gold=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=25 context_precision=0.27 faithfulness_rag=0.75 faithfulness_rag_gold=0.50 faithfulness_base_gold=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=26 context_precision=0.00 faithfulness_rag=0.60 faithfulness_rag_gold=0.40 faithfulness_base_gold=0.00
+id=27 context_precision=0.33 faithfulness_rag=0.80 faithfulness_rag_gold=0.00 faithfulness_base_gold=0.17
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=28 context_precision=0.45 faithfulness_rag=0.83 faithfulness_rag_gold=0.67 faithfulness_base_gold=0.20
+id=29 context_precision=0.00 faithfulness_rag=0.40 faithfulness_rag_gold=0.20 faithfulness_base_gold=0.10
+id=30 context_precision=1.00 faithfulness_rag=0.90 faithfulness_rag_gold=0.90 faithfulness_base_gold=0.17
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=31 context_precision=1.00 faithfulness_rag=1.00 faithfulness_rag_gold=0.91 faithfulness_base_gold=0.14
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=32 context_precision=1.00 faithfulness_rag=1.00 faithfulness_rag_gold=0.67 faithfulness_base_gold=0.20
+id=33 context_precision=0.70 faithfulness_rag=0.33 faithfulness_rag_gold=0.33 faithfulness_base_gold=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'Deadline expired before ope), waiting 60 s
+id=34 context_precision=0.33 faithfulness_rag=0.75 faithfulness_rag_gold=0.75 faithfulness_base_gold=0.00
+id=35 context_precision=0.50 faithfulness_rag=0.80 faithfulness_rag_gold=0.80 faithfulness_base_gold=0.00
+id=36 context_precision=1.00 faithfulness_rag=0.83 faithfulness_rag_gold=0.83 faithfulness_base_gold=0.40
+id=37 context_precision=1.00 faithfulness_rag=1.00 faithfulness_rag_gold=0.71 faithfulness_base_gold=0.08
+id=38 context_precision=1.00 faithfulness_rag=0.86 faithfulness_rag_gold=0.86 faithfulness_base_gold=0.12
+id=39 context_precision=0.50 faithfulness_rag=0.80 faithfulness_rag_gold=0.80 faithfulness_base_gold=0.60
+id=40 context_precision=1.00 faithfulness_rag=0.67 faithfulness_rag_gold=0.67 faithfulness_base_gold=0.00
+id=41 context_precision=0.25 faithfulness_rag=0.33 faithfulness_rag_gold=0.33 faithfulness_base_gold=0.00
+id=42 context_precision=0.00 faithfulness_rag=0.88 faithfulness_rag_gold=0.12 faithfulness_base_gold=0.18
+id=43 context_precision=0.00 faithfulness_rag=0.50 faithfulness_rag_gold=0.00 faithfulness_base_gold=0.00
+id=44 context_precision=0.82 faithfulness_rag=0.75 faithfulness_rag_gold=0.62 faithfulness_base_gold=0.40
+id=45 context_precision=0.50 faithfulness_rag=1.00 faithfulness_rag_gold=0.20 faithfulness_base_gold=0.33
+id=46 context_precision=0.29 faithfulness_rag=0.92 faithfulness_rag_gold=0.08 faithfulness_base_gold=0.17
+  metric failed: IncompleteOutputException('The output is incomplete due to a max_tokens length limit.')
+  metric failed: IncompleteOutputException('The output is incomplete due to a max_tokens length limit.')
+id=47 context_precision=1.00 faithfulness_rag=nan faithfulness_rag_gold=nan faithfulness_base_gold=0.60
+id=48 context_precision=0.95 faithfulness_rag=1.00 faithfulness_rag_gold=0.75 faithfulness_base_gold=0.33
+id=49 context_precision=0.75 faithfulness_rag=0.83 faithfulness_rag_gold=0.50 faithfulness_base_gold=0.00
+id=50 context_precision=0.00 faithfulness_rag=0.50 faithfulness_rag_gold=0.50 faithfulness_base_gold=0.50

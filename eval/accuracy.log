@@ -1,0 +1,454 @@
+id=1 accuracy_rag=1.00 accuracy_base=0.50
+id=2 accuracy_rag=1.00 accuracy_base=0.50
+id=3 accuracy_rag=1.00 accuracy_base=0.00
+id=4 accuracy_rag=1.00 accuracy_base=0.25
+id=5 accuracy_rag=1.00 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=6 accuracy_rag=1.00 accuracy_base=0.00
+id=7 accuracy_rag=0.00 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=8 accuracy_rag=0.75 accuracy_base=0.25
+id=9 accuracy_rag=0.50 accuracy_base=0.00
+id=10 accuracy_rag=0.75 accuracy_base=0.25
+id=11 accuracy_rag=1.00 accuracy_base=0.00
+id=12 accuracy_rag=1.00 accuracy_base=0.75
+id=13 accuracy_rag=1.00 accuracy_base=0.50
+id=14 accuracy_rag=0.75 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=15 accuracy_rag=0.50 accuracy_base=0.50
+id=16 accuracy_rag=0.50 accuracy_base=0.00
+id=17 accuracy_rag=1.00 accuracy_base=0.75
+id=18 accuracy_rag=1.00 accuracy_base=0.50
+id=19 accuracy_rag=0.50 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=20 accuracy_rag=0.75 accuracy_base=0.00
+id=21 accuracy_rag=0.00 accuracy_base=1.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=22 accuracy_rag=1.00 accuracy_base=1.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=23 accuracy_rag=1.00 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=24 accuracy_rag=1.00 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=25 accuracy_rag=1.00 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'Deadline expired before ope), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=26 accuracy_rag=0.50 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+judge still refused after 10 tries (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp); stopping
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=7 accuracy_rag=0.50 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=19 accuracy_rag=0.50 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=27 accuracy_rag=0.50 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=28 accuracy_rag=0.50 accuracy_base=0.75
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=29 accuracy_rag=0.00 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=30 accuracy_rag=0.75 accuracy_base=0.25
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=31 accuracy_rag=0.50 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=32 accuracy_rag=0.50 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=33 accuracy_rag=1.00 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+judge still refused after 10 tries (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']); stopping
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ClientError)
+Max retries exceeded. Total attempts: 1 (ClientError)
+  judge busy (['GenerateRequestsPerDayPerProjectPerModel-FreeTier']), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=34 accuracy_rag=1.00 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired befo), waiting 60 s
+id=35 accuracy_rag=1.00 accuracy_base=0.00
+id=36 accuracy_rag=0.75 accuracy_base=0.00
+id=37 accuracy_rag=0.75 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=38 accuracy_rag=1.00 accuracy_base=0.25
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ReadTimeout)
+Max retries exceeded. Total attempts: 1 (ReadTimeout)
+  judge busy (The read operation timed out), waiting 60 s
+id=39 accuracy_rag=1.00 accuracy_base=0.25
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=40 accuracy_rag=1.00 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=41 accuracy_rag=0.75 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired befo), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=42 accuracy_rag=0.25 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=43 accuracy_rag=0.00 accuracy_base=0.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=44 accuracy_rag=1.00 accuracy_base=1.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=45 accuracy_rag=0.50 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=46 accuracy_rag=0.50 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=47 accuracy_rag=1.00 accuracy_base=1.00
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=48 accuracy_rag=1.00 accuracy_base=0.00
+id=49 accuracy_rag=1.00 accuracy_base=0.00
+id=50 accuracy_rag=0.50 accuracy_base=0.25
+id=37 accuracy_rag=0.50 accuracy_base=0.00
+id=42 accuracy_rag=0.50 accuracy_base=0.50
+API call failed on attempt 1 (ServerError)
+Max retries exceeded. Total attempts: 1 (ServerError)
+  judge busy (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently exp), waiting 60 s
+id=47 accuracy_rag=1.00 accuracy_base=1.00

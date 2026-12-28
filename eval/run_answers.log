@@ -1,0 +1,54 @@
+Loading BGE-M3 embedding model...
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 1719.52it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 31007.24it/s]
+ 1  15.3s conf=HIGH ctx=7 | 'Winter break in the 115 academic year (2026-2027) starts on January 18'
+ 2   5.9s conf=HIGH ctx=8 | '115學年度第2學期於民國116年（2027年）2月22日開始上課 [1]。\n\n詳細資訊如下：\n- 加退選課程至3月2日止 [1]。\n- 第'
+ 3   9.5s conf=HIGH ctx=7 | 'The final exam week (期末多元評量週) for the first semester of the 115th acad'
+ 4  13.2s conf=HIGH ctx=8 | 'The last day to apply for a leave of absence in the first semester of '
+ 5  11.1s conf=HIGH ctx=7 | "TKU's 76th anniversary celebration is on November 7, 2026, and the ann"
+ 6   5.7s conf=HIGH ctx=8 | '115學年度的畢業典禮舉辦日期為2027年6月5日 [1]。請記得至淡江大學官方網站確認最新公告。'
+ 7   5.8s conf=HIGH ctx=8 | "I don't know the transfer application dates for academic year 116, as "
+ 8   5.0s conf=HIGH ctx=7 | 'The mid-semester course withdrawal period in the first semester of aca'
+ 9   4.8s conf=HIGH ctx=7 | 'If you receive a semester dormitory fee subsidy, you must complete 25 '
+10   6.3s conf=HIGH ctx=6 | 'The phone number of the Songtao Hall housing office is (02) 2621-5656,'
+11  10.6s conf=HIGH ctx=7 | 'The initial room inspection (初檢) for Songtao Hall this semester is sch'
+12   3.4s conf=HIGH ctx=6 | '松濤館的床號 1234-1 代表的意思如下：\n- 第 1 碼：館別，1 指的是松濤一館 [1]。\n- 第 2 碼：樓層，2 指的是松濤一館 '
+13   7.3s conf=HIGH ctx=7 | 'The TKU library was founded in 1950 and is named after the first chair'
+14   3.5s conf=HIGH ctx=5 | 'The main library has 2,806 reading seats (including 235 seats in the f'
+15   8.0s conf=HIGH ctx=8 | 'As a TKU student, you can obtain EndNote by downloading the software f'
+16   5.9s conf=HIGH ctx=7 | 'Lin Hsiu-Hui is the Section Chief of the Reference Services Section at'
+17   7.7s conf=HIGH ctx=7 | "Yes, you can borrow books at Soochow University's library using your T"
+18   8.8s conf=HIGH ctx=9 | 'Departments can recommend books and audiovisual materials for the libr'
+19   6.9s conf=HIGH ctx=8 | 'The Enyou Youth Hope Scholarship provides a total amount of 100,000 TW'
+20   7.8s conf=HIGH ctx=8 | 'The 2026 Foxconn Technology Award provides the following amounts and h'
+21   5.7s conf=HIGH ctx=7 | 'TKU offers various scholarship amounts depending on the specific progr'
+22   8.7s conf=HIGH ctx=7 | '日本台灣交流協會獎學金（短期留學生）每月獎學金為8萬日圓 [1]。請記得至淡江大學官方網站確認相關資訊是否因學期或計畫而有所調整。'
+23   6.3s conf=HIGH ctx=8 | 'New undergraduate students in the 115 academic year must upload their '
+24   5.8s conf=HIGH ctx=7 | '新生申請115學年度第1學期學分抵免的截止日為115年9月29日 [2, 4, 5]。請務必在此期限內上網填寫抵免資料並繳交成績單正本至系辦'
+25   4.2s conf=HIGH ctx=9 | 'Male students can change their household address by going to the Life '
+26   3.4s conf=HIGH ctx=7 | 'To pay tuition for online enrollment, you must obtain and pay your pay'
+27   3.4s conf=HIGH ctx=6 | 'Your TKU student email address format depends on your student number a'
+28   4.8s conf=HIGH ctx=7 | 'Yes, a withdrawn course will appear on your transcript [2], [5]. \n\nAcc'
+29   6.3s conf=LOW ctx=7 | "I don't know the interview organization specifically for the Electrica"
+30  10.1s conf=HIGH ctx=9 | '在 Windows 電腦上安裝學校授權的軟體，需透過學生版校園授權軟體伺服站以網路安裝方式進行 [1]。具體步驟如下：\n\n* **連線網路磁'
+31   7.6s conf=HIGH ctx=7 | 'You can reset your TKU account password either in person or via Email '
+32   4.5s conf=HIGH ctx=7 | 'Graduate students, undergraduate students, and continuing education st'
+33   7.3s conf=HIGH ctx=8 | '淡水校園教務處的夜間服務時間自115學年度起調整為17:00至21:15 [1, 5]。請於學期中或依官方公告確認最新資訊。'
+34   5.3s conf=HIGH ctx=7 | 'The Dean of Academic Affairs is Yang Li-Ren [1]. The Office of Academi'
+35  11.5s conf=HIGH ctx=7 | 'You should register for your Chinese language course between September'
+36   3.2s conf=HIGH ctx=6 | 'Foreign students can find drug-prevention information and multilingual'
+37   2.9s conf=HIGH ctx=7 | 'The International Companions for Learning (ICL) program offers interna'
+38   5.3s conf=HIGH ctx=8 | 'To register a team for the 115 Academic Year Freshman Cup ball games, '
+39   6.7s conf=HIGH ctx=6 | 'The rental fee for the Chueh Sheng International Hall is 18,000 NTD pe'
+40   3.7s conf=HIGH ctx=8 | '台北校園汽車停車場的使用時間為每日 07:00 至 22:00；未經申請核備者，不得過夜停放 [1]。請注意，相關規定與時間若有異動，建議至'
+41   7.1s conf=HIGH ctx=8 | 'The speed limit for vehicles entering the Lanyang campus is 25 kilomet'
+42   5.1s conf=HIGH ctx=9 | 'To apply for a parking permit at the Tamsui campus, you need to follow'
+43   6.3s conf=NONE ctx=8 | "I don't know the retention period for campus CCTV recordings as it is "
+44   4.0s conf=HIGH ctx=8 | '克難坡是通往淡水校園的132階陡坡，建於1953年間 [1]。它是淡江初創時進入校園的必經要道，象徵篳路藍縷、以啟山林的創校精神，也是考驗同'
+45   5.2s conf=HIGH ctx=9 | "TKU's computing center was founded in August 1968, when it was establi"
+46   4.4s conf=HIGH ctx=8 | "The freshman required course 'Social Issues Exploration and Practice' "
+47   3.5s conf=HIGH ctx=3 | 'Any undergraduate and graduate students currently enrolled at Tamkang '
+48   5.5s conf=HIGH ctx=8 | 'The Graduate Institute of Senior Healthcare Management offers two trac'
+49   5.6s conf=HIGH ctx=8 | 'You must pay no later than 7 days before the rental date [1, 4]. \n\n- T'
+50   2.8s conf=HIGH ctx=7 | 'Tamkang University ranked as the 1st private university for the 29th c'
+done

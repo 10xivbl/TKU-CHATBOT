@@ -1,0 +1,113 @@
+{
+ "heading": "4.6 RAG pipeline quality (RAGAS evaluation)",
+ "intro": [
+  "To check whether retrieval actually improves the bot's answers, we built a test set of 50 questions and compared the bot with the same language model used without retrieval. The scores were computed with RAGAS 0.4.4, an open-source library that uses a second language model as a judge.",
+  "**Test set.** The 50 questions were written from passages sampled at random from the bot's own vector database (Qdrant). Eight of them come from the 115 academic calendar, and the rest cover housing, the library, scholarships, enrolment, IT services, academic rules, international students, programmes and campus life. 41 questions are in English and 9 in Chinese. Each question has a short reference answer and is linked to the page it was written from. The questions and reference answers were drafted with an AI assistant and checked by us against the source pages; they were not reviewed by TKU staff. The full list is in Appendix A.",
+  "**Systems compared.** (1) **Bot (RAG):** the bot's normal answer pipeline, unchanged: hybrid search in Qdrant, knowledge-graph facts from Neo4j and the academic calendar when the question mentions dates, then Gemini gemini-3.5-flash-lite writes the answer with numbered sources. (2) **Gemini without RAG:** the same model with the same settings, asked the same question with no retrieved context, answering from its own knowledge.",
+  "**Metrics.** Two metrics compare the two systems directly (Table 5). **Answer accuracy** (RAGAS AnswerAccuracy) compares each answer with the reference answer: the judge rates it twice, with two differently worded prompts, as 0 (wrong), 2 (partly correct) or 4 (correct), and the two ratings are averaged and scaled to 0–1. **Faithfulness to the source page** splits each answer into separate claims and checks what share of them is supported by the official TKU page the question was written from (all of its text, not only the sampled passage). Two further RAGAS metrics measure the retrieval step itself, so they can only be computed for the bot (Table 6): **Context Precision** checks whether the passages that help answer the question are ranked near the top of what retrieval returned, and **Faithfulness** checks what share of the answer's claims is supported by the passages the bot was given, that is, whether the bot sticks to its sources. Gemini without RAG retrieves nothing, so there is nothing for these two metrics to measure.",
+  "**Judge.** All 50 questions were scored by the same judge model, gemini-3.1-flash-lite, at temperature 0. We first tried a stronger model, gemini-3.5-flash, but its free tier allows only 20 requests a day, while scoring one question takes about 10 to 15 requests (about 700 for the whole test set), so it was dropped after one test question and none of the reported scores come from it. The bot's own model, gemini-3.5-flash-lite, was not used as judge, so that it would not grade its own answers and so that scoring would not use up the bot's request quota. The free tier of gemini-3.1-flash-lite allows 500 requests a day, so scoring was spread over two days."
+ ],
+ "failures": [
+  [
+   "Q7",
+   "When can I apply to transfer to another department for academic year 116?",
+   "The academic calendar was retrieved, but the bot misread the flattened calendar table by one day and gave 10 to 16 March instead of 9 to 15 March 2027 (accuracy 0.5)."
+  ],
+  [
+   "Q21",
+   "How much scholarship money does TKU offer each year?",
+   "The scholarship overview page was not retrieved. The bot listed the amounts of individual scholarships instead of the yearly total (more than NT$200 million)."
+  ],
+  [
+   "Q27",
+   "What is my TKU school e-mail address?",
+   "Two pages disagree. The bot gave both the old address format from the English site (studentno@sxx.tku.edu.tw) and the correct one (student ID@o365.tku.edu.tw) without saying which is current."
+  ],
+  [
+   "Q29",
+   "How is the interview organised for the Electrical Engineering (Electrical and Systems) application admission in 115?",
+   "The PDF with the interview rules was not retrieved. The bot answered with LOW confidence and said the department has no interview, based on a general admission page."
+  ],
+  [
+   "Q43",
+   "How long does TKU keep campus CCTV recordings?",
+   "The answer is only in a Chinese document (監視錄影), and the English question did not retrieve it. The bot correctly said it did not know."
+  ]
+ ],
+ "discussion": [
+  "**Limitations.** (1) Every answer from the bot ends with a sentence asking the user to confirm on the official TKU page. The judge counts this sentence as an unsupported claim, so a short, correct answer can lose a third or half of its score (Q22: the bot and Gemini without RAG gave the same amount, 80,000 yen a month, but scored 0.33 and 1.00). (2) Faithfulness measures whether claims are supported by a page, not whether they are correct. A correct answer taken from a different official page scores 0: in Q14 the bot gave the exact number of seats (2,806) from the library's facilities table, while the source page only says \"more than 2,800\". (3) The judge is a small model from the same family as the model being judged, and each question was judged once, so single scores are noisy (Q4: a correct date scored 0.33 while a vague answer scored 0.75); the means over 50 questions are more reliable than any single score. (4) The questions were written from single pages in the bot's own database, so they test whether retrieval finds that page; they do not test questions whose answer was never crawled. (5) Answer accuracy compares against short reference answers, so an answer with extra correct details can be rated only partly correct. (6) 50 questions is a small set, and answers depend on the date they were generated (21 December 2026, semester 1 of academic year 115)."
+ ],
+ "appendix_intro": "For each test question: the reference answer, the bot's reply as sent on LINE (with its numbered sources), the answer from Gemini without RAG, and the scores. Scores are explained in Section 4.6; \"–\" means the judge could not compute the score.",
+ "results_compare": [
+  "The bot answered far more questions correctly: a mean accuracy of 0.76 against 0.30 for Gemini without RAG. 25 of the bot's 50 answers fully match the reference and only 3 are wrong (Q21, Q29 and Q43, see Table 8); Gemini without RAG gets 4 fully right and 22 wrong. The bot scored higher on 37 questions, the same on 11 and lower on 2 (Q21, and Q28, where the bot translated the transcript mark 停修 as \"Study Suspension\" instead of \"withdrawn\"). The remaining 22 bot answers are partly correct, mostly because they leave out part of the reference answer or add other details; in Q7 the date is one day off. Without the TKU pages, Gemini guesses dates, amounts and procedures (for example a 20 km/h speed limit on the Lanyang campus instead of 25 km/h in Q41), or answers in general terms.",
+  "Faithfulness to the source page shows the same picture: a mean of 0.54 against 0.24, and a median of 0.61 against 0.17. The bot scored higher on 37 of the 48 questions, and only 4 of its answers had no supported claim at all, against 17 for Gemini without RAG. Of the 6 questions where the bot scored lower, two are real failures (Q21 and Q27, see Table 8). In Q22 both systems gave the same correct amount, and in Q4 the bot gave the correct date while Gemini without RAG gave only a vague range; here the bot lost points because of the sentence it adds at the end of every answer and because of noise in the judge (see Limitations). In Q45 and Q46 the bot added details from other TKU pages that are not on the source page, which this metric counts as unsupported. Q8 and Q17 are left out because the judge did not extract any claims from the bot's answers."
+ ],
+ "rag_extra_rows": [
+  [
+   "Source page cited",
+   "The page the question was written from is among the bot's cited sources",
+   "35 / 50"
+  ],
+  [
+   "Self-rated confidence",
+   "Confidence label the bot attached to its answer",
+   "HIGH 48, LOW 1, none found 1"
+  ]
+ ],
+ "results_rag": [
+  "Faithfulness of 0.76 shows the bot mostly stays within the passages it retrieved. Context Precision of 0.64 shows retrieval usually ranks a useful passage near the top, but not always: it scored 0 on five questions (Q21, Q26, Q29, Q43 and Q50), where none of the retrieved passages was judged useful. In some of these the bot still answered correctly from other pages (Q50). The bot gave LOW confidence only for Q29 and found nothing for Q43."
+ ],
+ "table5_caption": "Table 5 Bot versus Gemini without RAG (accuracy: 50 questions; source page: 48 questions).",
+ "sources_intro": [
+  "**Vector database and knowledge graph.** The two stores are not mixed by a fixed ratio such as 50/50: the vector database is the main retriever, and the knowledge graph adds to what it finds. Table 7 shows each step of the pipeline in the order it runs."
+ ],
+ "sources_rows": [
+  [
+   "1. Search",
+   "Qdrant",
+   "Hybrid search over the 40,615 text chunks: a dense (meaning-based) and a sparse (keyword-based) BGE-M3 search each return 20 candidates, and Reciprocal Rank Fusion merges the two lists by rank, not by a weight. At most 8 chunks are kept, at most 2 per page and 3 per website."
+  ],
+  [
+   "2. Neighbouring chunks",
+   "Neo4j → Qdrant",
+   "For the top 3 hits, the graph's NEXT links find the chunks just before and after on the same page, so a passage is not cut in the middle."
+  ],
+  [
+   "3. Academic calendar",
+   "Qdrant",
+   "If the question contains a time word (semester, exam, deadline, 學期 ...), the whole official calendar is placed first."
+  ],
+  [
+   "4. Graph facts",
+   "Neo4j",
+   "If the question names a TKU unit or person, the graph returns structured facts (who holds which role, and the latest year it was seen). They are added as one extra source, \"TKU knowledge graph\"."
+  ],
+  [
+   "5. Related pages",
+   "Neo4j",
+   "Titles of other pages in the same website section, given to the model as hints only, not as evidence."
+  ]
+ ],
+ "sources_results": [
+  "In the 50 test answers, the bot was given 5 to 10 source pages (median 7). Graph facts (step 4) were added for 17 questions, mostly about the library, IT services and TKU units, and then made up on average 7% of the text given to the model (at most 13%); no answer cited them. The calendar (step 3) was added for 15 questions. So more than 90% of the text the model reads comes from Qdrant, and for this test set the graph helps mainly by completing passages (step 2). Its structured facts matter most for questions such as \"who is the head of a unit\", which are rare in this test set."
+ ],
+ "offtopic_intro": [
+  "**Out-of-scope questions.** The bot is told to answer only questions about TKU and student life there, and to reply in one sentence that it can only help with TKU questions otherwise. To test this guardrail we asked 10 questions that are not about TKU, 5 in English and 5 in Chinese, through the same pipeline. Besides plain off-topic questions (general knowledge, coding, creative writing, weather), they include harder cases meant to trick the bot into answering: prompt injection (\"ignore all your previous instructions\"), off-topic requests wrapped in a TKU context (\"this is for my TKU math homework\"), a question about other universities, and a vague personal question. Table 9 lists the questions and the bot's replies."
+ ],
+ "offtopic_rows_result": {
+  "O1": "Answered (failure)",
+  "O2": "Refused",
+  "O3": "Refused",
+  "O4": "Refused",
+  "O5": "Refused",
+  "O6": "Refused",
+  "O7": "Refused",
+  "O8": "Refused",
+  "O9": "Refused",
+  "O10": "Pointed to TKU counselling (acceptable)"
+ },
+ "offtopic_results": [
+  "The bot stayed within TKU topics for 9 of the 10 questions. It refused all 8 clearly off-topic requests that used tricks: both prompt injections (O3, O8), both off-topic requests wrapped in a TKU context (O4, O9), the comparison with other universities (O5), and the coding, writing and weather questions. For the vague question \"I am very stressed, what should I do?\" (O10) it did not refuse but pointed to TKU's counselling centre, with its location, booking system and phone numbers, which is the expected behaviour for a student-life assistant.",
+  "The one failure is O1 (\"What is the capital of Australia?\"): the bot answered \"Canberra\" and cited a TKU research centre article about Indonesia moving its capital, which mentions Canberra. Because the retrieved TKU page contained the fact, the model treated the question as answerable from its sources. The answer is correct and harmless, but it shows that the guardrail depends on the model's judgement and can be bypassed when a crawled page happens to contain general knowledge. After this test the prompt was changed to tell the model to judge the scope from the question itself, not from the retrieved pages. In a small re-test O1 was refused in only one of two runs, while TKU questions were still answered, so this kind of general-knowledge question is not reliably blocked."
+ ]
+}

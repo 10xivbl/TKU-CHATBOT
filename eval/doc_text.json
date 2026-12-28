@@ -1,0 +1,61 @@
+{
+  "heading": "4.6 RAG pipeline quality (RAGAS evaluation)",
+  "intro": [
+    "To check whether retrieval actually improves the bot's answers, we built a test set of 50 questions and compared the bot with the same language model used without retrieval. The scores were computed with RAGAS 0.4.4, an open-source library that uses a second language model as a judge.",
+    "**Test set.** The 50 questions were written from passages sampled at random from the bot's own vector database (Qdrant). Eight of them come from the 115 academic calendar, and the rest cover housing, the library, scholarships, enrolment, IT services, academic rules, international students, programmes and campus life. 41 questions are in English and 9 in Chinese. Each question has a short reference answer and is linked to the page it was written from. The questions and reference answers were drafted with an AI assistant and checked by us against the source pages; they were not reviewed by TKU staff. The full list is in Appendix A.",
+    "**Systems compared.** (1) **Bot (RAG):** the bot's normal answer pipeline, unchanged: hybrid search in Qdrant, knowledge-graph facts from Neo4j and the academic calendar when the question mentions dates, then Gemini gemini-3.5-flash-lite writes the answer with numbered sources. (2) **Gemini without RAG:** the same model with the same settings, asked the same question with no retrieved context, answering from its own knowledge.",
+    "**Metrics.** To compare the two systems directly, we scored **faithfulness to the source page** for both: the judge splits each answer into separate claims and checks what share of them is supported by the official TKU page the question was written from (all of its text, not only the sampled passage). Table 5 compares the two systems on this score. Two further RAGAS metrics measure the retrieval step itself, so they can only be computed for the bot (Table 6): **Context Precision** checks whether the passages that help answer the question are ranked near the top of what retrieval returned, and **Faithfulness** checks what share of the answer's claims is supported by the passages the bot was given, that is, whether the bot sticks to its sources. Gemini without RAG retrieves nothing, so there is nothing for these two metrics to measure.",
+    "**Judge.** All 50 questions were scored by the same judge model, gemini-3.1-flash-lite, at temperature 0. We first tried a stronger model, gemini-3.5-flash, but its free tier allows only 20 requests a day, while scoring one question takes about 10 to 15 requests (about 700 for the whole test set), so it was dropped after one test question and none of the reported scores come from it. The bot's own model, gemini-3.5-flash-lite, was not used as judge, so that it would not grade its own answers and so that scoring would not use up the bot's request quota. The free tier of gemini-3.1-flash-lite allows 500 requests a day, so scoring was spread over two days."
+  ],
+  "failures": [
+    [
+      "Q7",
+      "When can I apply to transfer to another department for academic year 116?",
+      "The bot adds the academic calendar only when the question contains a time word such as \"semester\" or \"exam\"; \"transfer\" is not one of them, so the calendar with the dates was not retrieved. The bot said it did not know, which is correct behaviour, but still labelled the answer HIGH confidence. Fixed after the evaluation: \"transfer\", \"apply\" and \"deadline\" were added to the list of time words (see below)."
+    ],
+    [
+      "Q21",
+      "How much scholarship money does TKU offer each year?",
+      "The scholarship overview page was not retrieved. The bot listed the amounts of individual scholarships instead of the yearly total (more than NT$200 million)."
+    ],
+    [
+      "Q27",
+      "What is my TKU school e-mail address?",
+      "Two pages disagree. The bot gave both the old address format from the English site (studentno@sxx.tku.edu.tw) and the correct one (student ID@o365.tku.edu.tw) without saying which is current."
+    ],
+    [
+      "Q29",
+      "How is the interview organised for the Electrical Engineering (Electrical and Systems) application admission in 115?",
+      "The PDF with the interview rules was not retrieved. The bot answered with LOW confidence and said the department has no interview, based on a general admission page."
+    ],
+    [
+      "Q43",
+      "How long does TKU keep campus CCTV recordings?",
+      "The answer is only in a Chinese document (監視錄影), and the English question did not retrieve it. The bot correctly said it did not know."
+    ]
+  ],
+  "discussion": [
+    "**Change after the evaluation.** Q7 showed that the list of time words that adds the academic calendar was too narrow. We added \"transfer\", \"apply\" and \"deadline\" to it (one line in rag/graphrag.py, with a unit test). All scores in this section were measured before this change. Besides Q7, the change also adds the calendar to four other test questions that contain \"apply\" or \"deadline\" (Q19, Q37, Q42 and Q47); the effect on these questions has not been measured yet.",
+    "**Limitations.** (1) Every answer from the bot ends with a sentence asking the user to confirm on the official TKU page. The judge counts this sentence as an unsupported claim, so a short, correct answer can lose a third or half of its score (Q22: the bot and Gemini without RAG gave the same amount, 80,000 yen a month, but scored 0.33 and 1.00). (2) Faithfulness measures whether claims are supported by a page, not whether they are correct. A correct answer taken from a different official page scores 0: in Q14 the bot gave the exact number of seats (2,806) from the library's facilities table, while the source page only says \"more than 2,800\". (3) The judge is a small model from the same family as the model being judged, and each question was judged once, so single scores are noisy (Q4: a correct date scored 0.33 while a vague answer scored 0.75); the means over 50 questions are more reliable than any single score. (4) The questions were written from single pages in the bot's own database, so they test whether retrieval finds that page; they do not test questions whose answer was never crawled. (5) 50 questions is a small set, and answers depend on the date they were generated (21 December 2026, semester 1 of academic year 115)."
+  ],
+  "appendix_intro": "For each test question: the reference answer, the bot's reply as sent on LINE (with its numbered sources), the answer from Gemini without RAG, and the scores. Scores are explained in Section 4.6; \"–\" means the judge could not compute the score.",
+  "results_compare": [
+    "With retrieval, the bot's answers were much closer to the official pages: a mean of 0.53 against 0.23 for Gemini without RAG, and a median of 0.60 against 0.17. The bot scored higher on 35 of the 47 questions, and only 4 of its answers had no supported claim at all, against 17 for Gemini without RAG. Without the TKU pages, Gemini guesses dates, amounts and procedures (for example a 20 km/h speed limit on the Lanyang campus instead of 25 km/h in Q41), or answers in general terms. Three questions (Q8, Q17 and Q47) are left out because the judge could not score the bot's answer: for Q8 and Q17 it did not extract any claims, and for Q47 its output was cut off by its length limit.",
+    "Of the 7 questions where the bot scored lower, two are real failures (Q21 and Q27, see Table 7). In Q22 both systems gave the same correct amount, and in Q4 the bot gave the correct date while Gemini without RAG gave only a vague range; here the bot lost points because of the sentence it adds at the end of every answer and because of noise in the judge (see Limitations). In Q42, Q45 and Q46 the bot added details from other TKU pages that are not on the source page, which this metric counts as unsupported."
+  ],
+  "rag_extra_rows": [
+    [
+      "Source page cited",
+      "The page the question was written from is among the bot's cited sources",
+      "34 / 50"
+    ],
+    [
+      "Self-rated confidence",
+      "Confidence label the bot attached to its answer",
+      "HIGH 48, LOW 1, none found 1"
+    ]
+  ],
+  "results_rag": [
+    "Faithfulness of 0.74 shows the bot mostly stays within the passages it retrieved. Context Precision of 0.64 shows retrieval usually ranks a useful passage near the top, but not always: it scored 0 on seven questions (Q7, Q21, Q26, Q29, Q42, Q43 and Q50), where none of the retrieved passages was judged useful. In some of these the bot still answered correctly from other pages (Q50). The bot gave LOW confidence only for Q29 and found nothing for Q43."
+  ]
+}
