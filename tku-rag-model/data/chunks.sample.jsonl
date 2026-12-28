@@ -1,0 +1,2 @@
+{"id":"lib_0","url":"https://example.tku.edu.tw/lib","title":"圖書館 Library","lang":"zh","text":"淡江大學圖書館開放時間：週一至週五 08:00-22:00。","chunk_index":0,"links":[]}
+{"id":"lib_en_0","url":"https://example.tku.edu.tw/en/lib","title":"Library","lang":"en","text":"The TKU library is open Monday to Friday, 08:00-22:00.","chunk_index":0,"links":["https://example.tku.edu.tw/lib"]}

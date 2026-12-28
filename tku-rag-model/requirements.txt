@@ -1,0 +1,7 @@
+google-genai
+qdrant-client
+neo4j
+FlagEmbedding
+python-dotenv
+tqdm
+openai

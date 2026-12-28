@@ -1,0 +1,13 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.2  # pinned: storage/ is only readable by close versions; upgrade one minor at a time
+    ports: ["127.0.0.1:6333:6333"]  # this machine only: Qdrant has no password
+    volumes: ["./storage/qdrant:/qdrant/storage"]
+    restart: unless-stopped
+  neo4j:
+    image: neo4j:5.26.34-community  # pinned: a newer 5.x upgrades storage/ in place, with no way back
+    ports: ["127.0.0.1:7474:7474", "127.0.0.1:7687:7687"]
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-change-me-please}
+    volumes: ["./storage/neo4j:/data"]
+    restart: unless-stopped
