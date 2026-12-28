@@ -10,6 +10,7 @@ SOURCES_FILE = os.path.join(ROOT, "sources.json")
 # listed in more than one section, the shortest interval wins.
 SECTION_INTERVAL_DAYS = {
     "weekly": 7,
+    "base": 30,
     "semi_annually": 182,
 }
 SCHEDULED_SECTIONS = list(SECTION_INTERVAL_DAYS)
@@ -65,7 +66,6 @@ NO_FOLLOW_PATTERNS = ("/Front/Faculty/", "Calendar.asp", "rtdoc_id")
 MAX_LINKS_PER_PAGE = 10         # article links / document links taken per page
 MIN_ANCHOR_CHARS = 6             # shorter link texts are treated as menu items
 
-MAX_ARTICLE_AGE_DAYS = 90
 
 # Already-stored articles/documents are not fetched again until this many days old.
 ARTICLE_RECHECK_DAYS = 30

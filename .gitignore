@@ -9,3 +9,17 @@ __pycache__/
 venv/
 env/
 .venv/
+# tku-rag-model: only code is tracked; index data (~1.4GB) and chunk files (~140MB) stay local
+tku-rag-model/storage/
+tku-rag-model/data/*
+!tku-rag-model/data/chunks.sample.jsonl
+
+# tku crawler: everything it generates stays local (seen.db is still tracked on purpose: shared crawl state)
+tku/data/
+tku/logs/
+
+# evaluation (eval/): the judge's API key, its response cache and the ragas venv stay local
+eval/.env.judge
+eval/.judge_cache_*/
+ragasvenv/
+.DS_Store

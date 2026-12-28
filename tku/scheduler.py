@@ -102,6 +102,8 @@ def main():
     print(f"Crawling... (log: {log})")
     code = subprocess.run(cmd).returncode
     print(f"Crawl finished with exit code {code}.")
+    if code:  # never export a broken crawl; a non-zero exit lets cron / Task Scheduler see the failure
+        sys.exit(code)
 
     if args.no_export:
         return
@@ -110,7 +112,7 @@ def main():
         exp += ["--section", ",".join(sections)]
     if args.out:
         exp += ["--out", args.out]
-    subprocess.run(exp)
+    sys.exit(subprocess.run(exp).returncode)
 
 
 if __name__ == "__main__":

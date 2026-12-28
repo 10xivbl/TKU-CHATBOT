@@ -93,6 +93,7 @@ def main():
     args = ap.parse_args()
 
     store = Store()
+    # shortcut: loads every active page's text (~3 MB for 1.5k pages); select metadata first if seen.db grows to GBs
     rows = store.db.execute(
         "SELECT * FROM pages WHERE status='active' AND text IS NOT NULL AND text != ''"
         " ORDER BY section, label, url").fetchall()
