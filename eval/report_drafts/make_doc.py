@@ -1,5 +1,7 @@
-"""Build RAGAS_Evaluation.docx in the format of the user's report (styles and table look copied from it, read-only).
-Usage (from the repo root): ragasvenv/bin/python -I eval/make_doc.py <template.docx> <out.docx>"""
+"""Draft of the report's evaluation section (RAGAS_Evaluation.docx), styled like the group's report (the template is
+only read). Not needed to run or score the evaluation. Data files are read from eval/, the prose from this folder.
+Usage (from the repo root): ragasvenv/bin/python -I eval/report_drafts/make_doc.py <template.docx> <out.docx>
+    [scores file] [prose file] [answers file] [accuracy file]"""
 import copy, json, math, os, re, statistics, sys
 
 import docx
@@ -8,16 +10,17 @@ from docx.oxml.ns import qn
 from docx.shared import Pt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+EVAL = os.path.dirname(HERE)  # the data files are in eval/
 TEMPLATE, OUT = sys.argv[1], sys.argv[2]
 SCORES = sys.argv[3] if len(sys.argv) > 3 else "scores.jsonl"  # questions missing from it are listed as not scored
 
 ANSWERS = sys.argv[5] if len(sys.argv) > 5 else "answers.jsonl"
 ACCURACY = sys.argv[6] if len(sys.argv) > 6 else None  # optional AnswerAccuracy scores
-tests = {r["id"]: r for r in map(json.loads, open(os.path.join(HERE, ANSWERS)))}
-scores = {r["id"]: r for r in map(json.loads, open(os.path.join(HERE, SCORES)))}
+tests = {r["id"]: r for r in map(json.loads, open(os.path.join(EVAL, ANSWERS)))}
+scores = {r["id"]: r for r in map(json.loads, open(os.path.join(EVAL, SCORES)))}
 assert set(scores) <= set(tests)
 if ACCURACY:
-    for r in map(json.loads, open(os.path.join(HERE, ACCURACY))):
+    for r in map(json.loads, open(os.path.join(EVAL, ACCURACY))):
         scores[r["id"]].update(r)
 TEXT = json.load(open(os.path.join(HERE, sys.argv[4] if len(sys.argv) > 4 else "doc_text.json")))  # prose written after reading the results
 
@@ -154,7 +157,7 @@ if "offtopic_rows_result" in TEXT:  # out-of-scope questions (bot replies read f
         p(para)
     caption(f"Table {fail_no + 1} Out-of-scope questions: the bot's reply and whether it stayed within TKU topics.")
     orow = []
-    for r in map(json.loads, open(os.path.join(HERE, "offtopic_answers.jsonl"))):
+    for r in map(json.loads, open(os.path.join(EVAL, "offtopic_answers.jsonl"))):
         first = r["reply"].split("\n")[0]
         orow.append([r["id"], r["kind"], r["question"], first if len(first) <= 120 else first[:117] + "...", TEXT["offtopic_rows_result"][r["id"]]])
     table(["#", "Type", "Question", "Bot reply (first line)", "Result"], orow, [600, 1500, 2600, 3072, 1300])

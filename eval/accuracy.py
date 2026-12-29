@@ -8,7 +8,7 @@ from dotenv import dotenv_values
 from google import genai
 from ragas.cache import DiskCacheBackend
 from ragas.llms import llm_factory
-from ragas.metrics.collections import AnswerAccuracy, ContextPrecisionWithReference, Faithfulness
+from ragas.metrics.collections import AnswerAccuracy
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)  # eval/ sits in the repo root
@@ -48,7 +48,6 @@ async def agenerate(*a, **k):
 
 
 llm.agenerate = agenerate
-faith, cprec = Faithfulness(llm=llm), ContextPrecisionWithReference(llm=llm)
 
 
 async def safe(coro):

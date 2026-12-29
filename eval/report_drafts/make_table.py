@@ -1,5 +1,6 @@
-"""Build a one-table docx of the 50 test questions, styled like the user's report (template read-only).
-Usage (from the repo root): ragasvenv/bin/python -I eval/make_table.py <template.docx> <out.docx>"""
+"""Draft of the test-question table (testset_table.docx), styled like the group's report (the template is only read).
+Not needed to run or score the evaluation.
+Usage (from the repo root): ragasvenv/bin/python -I eval/report_drafts/make_table.py <template.docx> <out.docx>"""
 import copy, json, os, sys
 
 import docx
@@ -8,8 +9,9 @@ from docx.oxml.ns import qn
 from docx.shared import Pt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+EVAL = os.path.dirname(HERE)  # testset.jsonl is in eval/
 TEMPLATE, OUT = sys.argv[1], sys.argv[2]
-tests = [json.loads(l) for l in open(os.path.join(HERE, "testset.jsonl"))]
+tests = [json.loads(l) for l in open(os.path.join(EVAL, "testset.jsonl"))]
 assert len(tests) == 50 and [t["id"] for t in tests] == list(range(1, 51))
 
 doc = docx.Document(TEMPLATE)
