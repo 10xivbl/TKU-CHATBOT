@@ -23,3 +23,16 @@ eval/.env.judge
 eval/.judge_cache_*/
 ragasvenv/
 .DS_Store
+
+# TKU-crawler (28 Oct to 1 Nov crawl): what crawl.py and clean.py generate stays local;
+# the cleaned dataset data/datatosend/pages_rag_ready.jsonl and the sample are tracked
+TKU-crawler/crawls/
+TKU-crawler/seen.db
+TKU-crawler/crawl_*.log
+TKU-crawler/data/pages*.jsonl
+TKU-crawler/data/crawl_results_*.jsonl
+TKU-crawler/data/failed_urls.txt
+TKU-crawler/data/skipped_pdfs.txt
+TKU-crawler/data/scanned_pdfs/
+TKU-crawler/data/datatosend/report/
+TKU-crawler/data/datatosend/sample/output/
